@@ -866,5 +866,9 @@
       ],
       "conclusion": "Le LIFENING Beauty Collagen Ampoule démontre une neutralité sensorielle supérieure et une efficacité d'ingrédients validée, particulièrement pour la Centella Asiatica et le Peptide de Collagène SH certifié MFDS, atteignant une moyenne composite de 3,68. Cependant, la viabilité commerciale au Canada est entravée par un NPS négatif (-17,0) entraîné par des déficits de confiance dans la marque et une résistance au prix parmi les segments à faibles revenus. Le succès nécessite une transition du récit pur des ingrédients vers des points de preuve cliniques tangibles, spécifiquement via des recommandations de dermatologues et des données de pénétration localisées, pour convertir les utilisateurs passifs en promoteurs et stabiliser la position sur le marché post-intervention."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
